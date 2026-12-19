@@ -1,6 +1,10 @@
 # Changelog
 
-## v2.3.1 · 2026-10-01
+## v2.3.2 · 2026-12-19
+
+* Update the build and test tools (Vite 8.4, vite-plugin-pwa 2, Vitest 5.1, happy-dom 21, Playwright 1.66) and the packages they use, which closes the open security advisories that have a fix. No functional change.
+
+## v2.3.1 · 2026-10-01 · [5bbac4a](https://github.com/mkuehne-git/necklace-splitting/commit/5bbac4a)
 
 * No functional change. The plan for this release is marked done.
 
